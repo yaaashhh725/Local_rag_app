@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+pymupdf
+pytesseract
+Pillow
+streamlit
+ollama
+sentence-transformers
+blinker

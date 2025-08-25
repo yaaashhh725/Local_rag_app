@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+documents
+temp_uploads
+temp_vector_store
+vector_store
+
+rag-app.zip
